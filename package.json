@@ -17,7 +17,7 @@
     "qrcode.react": "^4.2.0",
     "react": "^19",
     "react-dom": "^19",
-    "ws": "^8.21.1"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",
