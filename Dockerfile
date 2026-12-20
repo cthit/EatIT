@@ -1,4 +1,4 @@
-FROM node:26-alpine AS builder
+FROM node:26.15.1-alpine AS builder
 
 WORKDIR /app
 
@@ -17,7 +17,7 @@ COPY . .
 RUN pnpm run build
 
 # Production stage
-FROM node:26-alpine
+FROM node:26.15.1-alpine
 
 WORKDIR /app
 
